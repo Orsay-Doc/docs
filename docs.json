@@ -61,7 +61,8 @@
               "fr/instagram-inbound/1-connect",
               "fr/instagram-inbound/2-agent",
               "fr/instagram-inbound/3-sequence",
-              "fr/instagram-inbound/4-conversations"
+              "fr/instagram-inbound/4-conversations",
+              "fr/instagram-inbound/manychat"
             ]
           },
           {
@@ -131,7 +132,8 @@
               "en/instagram-inbound/1-connect",
               "en/instagram-inbound/2-agent",
               "en/instagram-inbound/3-sequence",
-              "en/instagram-inbound/4-conversations"
+              "en/instagram-inbound/4-conversations",
+              "en/instagram-inbound/manychat"
             ]
           },
           {

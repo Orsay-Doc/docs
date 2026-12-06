@@ -1,0 +1,59 @@
+---
+title: "ManyChat puis Orsay"
+description: "ManyChat envoie le message de bienvenue, puis l'agent Orsay prend la conversation dès que la personne répond."
+---
+
+ManyChat accueille vos nouveaux abonnés Instagram, l'agent Orsay prend la suite de la conversation. Les deux outils tournent sur le même compte : il suffit de régler chacun d'eux.
+
+## Ce qui se passe
+
+1. ManyChat envoie son message de bienvenue, puis s'arrête.
+2. La personne répond.
+3. Orsay crée le lead et l'agent répond. Il voit le message de bienvenue de ManyChat dans l'historique de la conversation.
+
+Tant que la personne ne répond pas, Orsay ne fait rien.
+
+## Côté ManyChat
+
+<Steps>
+  <Step title="Terminez le flux de bienvenue après le premier message">
+    Le flux envoie la bienvenue et ne contient ni question ni relance. Tout ce que ManyChat envoie ensuite arrive dans la même conversation que l'agent Orsay.
+  </Step>
+  <Step title="Désactivez la réponse par défaut">
+    Coupez la **Default Reply** de ManyChat. Sinon, ManyChat et Orsay répondent tous les deux au premier message de la personne.
+  </Step>
+  <Step title="Vérifiez vos autres automatisations en DM">
+    Une automatisation ManyChat qui répond aux messages privés (mots-clés en DM par exemple) répondra en même temps que l'agent Orsay. Gardez seulement celles que vous voulez voir répondre à la place d'Orsay.
+  </Step>
+</Steps>
+
+## Côté Orsay
+
+<Steps>
+  <Step title="Créez une séquence Instagram « Message reçu »">
+    Suivez [3. Créer votre séquence](/fr/instagram-inbound/3-sequence) avec le déclencheur **Message reçu**.
+  </Step>
+  <Step title="Répondez aussi aux conversations en cours">
+    Dans l'onglet de l'agent, activez **Répondre aussi aux conversations en cours**. La conversation contient déjà le message de bienvenue de ManyChat : sans ce réglage, l'agent reste coupé pour cette personne.
+  </Step>
+  <Step title="Laissez l'IA s'activer même si vous avez écrit en premier">
+    Laissez désactivé **Ne pas activer l'IA si j'ai envoyé le premier message**. C'est votre compte qui a envoyé la bienvenue : avec ce réglage activé, l'agent ne répondrait jamais aux personnes accueillies par ManyChat.
+  </Step>
+  <Step title="Publiez">
+    Activez et publiez la séquence.
+  </Step>
+</Steps>
+
+## Limites
+
+<Warning>
+**Orsay n'écrit pas en premier.** Instagram ne prévient pas Orsay d'un nouvel abonné : c'est ManyChat qui envoie la bienvenue, et l'agent attend la réponse de la personne.
+</Warning>
+
+- **Orsay répond à tous les DM**, pas seulement aux personnes accueillies par ManyChat. Une personne qui écrit dans un autre flux ManyChat reçoit aussi une réponse de l'agent.
+- **Un message envoyé par ManyChat après le début de la conversation compte comme une réponse manuelle.** Par défaut, l'agent se coupe alors sur cette conversation. Vous pouvez le garder actif dans **[Paramètres → Espace de travail → Conversations](https://app.orsay.ai/settings/workspace/conversations)**, mais les deux outils répondront alors à la personne.
+- **ManyChat et Orsay reçoivent chaque message.** Rien ne les empêche de répondre tous les deux : c'est la configuration ManyChat ci-dessus qui l'évite.
+
+## Voir aussi
+
+→ [4. Gérer les conversations](/fr/instagram-inbound/4-conversations)
