@@ -41,9 +41,34 @@ A **sequence** on the WhatsApp Business API always starts with an **approved tem
   </Step>
 </Steps>
 
-## The 24-hour rule
+## The 24-hour rule {#24h-window}
 
-WhatsApp Business has a **24-hour messaging window**: after a lead replies, the agent can write freely for 24 hours. After that, you must send another approved template to re-open the conversation. Use **follow-ups** in the sequence to schedule template-based re-engagements at the right cadence.
+WhatsApp Business refuses free-form messages sent more than **24 hours after the lead's last message**. After that, only an approved template can re-open the conversation.
+
+The agent's follow-ups take this into account:
+
+- A follow-up planned after the window closes is **moved earlier**, just before it closes (30 minutes before, or to the last working hour), if at least 1 hour remains after the previous message.
+- Otherwise it is **cancelled**, along with the follow-ups after it.
+
+Each moved or cancelled follow-up shows up in the conversation with its reason.
+
+### Follow up with a template after 24 h {#template-followup}
+
+In the agent tab, under follow-ups, turn on **Follow up with a template after 24 h**. When the window cancels a follow-up, Orsay sends the `orsay_relance` template instead, in French:
+
+> Bonjour, je reviens vers vous suite à notre échange. Vous avez toujours un moment pour en parler ?
+
+(*"Hello, following up on our conversation. Do you still have a moment to talk about it?"*)
+
+- Only for leads that arrive after you turn it on.
+- At most one template per AI reply, and never twice in 7 days to the same lead.
+- It is not sent if the lead replies first, or until Meta approves the template.
+
+In the conversation, that follow-up shows **Follow-up replaced by the orsay_relance template**, with the AI message it replaces.
+
+<Warning>
+**Paid.** Meta bills each template sent to your WhatsApp Business account.
+</Warning>
 
 ## Bulk leads via CSV or Zapier
 
