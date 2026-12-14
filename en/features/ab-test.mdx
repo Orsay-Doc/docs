@@ -1,0 +1,60 @@
+---
+title: "🧪 First message A/B test"
+description: "Compare two first messages on a sequence's new leads and keep the one that gets more replies."
+---
+
+The first message decides whether a lead replies. The **A/B test** sends your current first message (version A) to part of the new leads, another version (version B) to the rest, and counts the replies on each side.
+
+<Note>
+**Outbound sequences only**: on WhatsApp, **Contact created** and **Contact subscribed to sequence**; on Instagram, **Story reply** and **Comment**. The sequence must already be saved.
+</Note>
+
+## Start a test
+
+<Steps>
+  <Step title="Open the first action step">
+    In **[Sequences](https://app.orsay.ai/sequences)**, open the sequence, then its first action step, and go to the **A/B test** tab.
+  </Step>
+  <Step title="Write version B">
+    Click **Write version B**. Version A is your current first message.
+    - **WhatsApp Business**: pick a template. It must be approved on every WhatsApp number of the sequence.
+    - **Personal WhatsApp and Instagram**: write a text, or add a voice note. On Instagram, the text can't contain a link.
+
+    If the first message has a video, it is sent with both versions.
+  </Step>
+  <Step title="Choose the share of leads">
+    In **Share of new leads who get B**, enter a whole number between 1 and 99. A gets the rest.
+  </Step>
+  <Step title="Start">
+    Click **Start the test**. You can also **Save draft**: no lead gets B until the test starts.
+  </Step>
+</Steps>
+
+<Tip>
+Publish your changes to the sequence first: the test won't start or stop while there are unpublished changes.
+</Tip>
+
+## Read the results
+
+During the test, the tab shows for each version the messages **sent**, the **replies** and the **reply rate**, with a verdict:
+
+| Verdict | What it means |
+|---|---|
+| Not enough data | Each version needs more replies before A and B can be compared. The tab says how many are missing. |
+| No clear winner | A and B are level for now. |
+| Winner | One version has a higher reply rate, and the gap is too large to be chance. |
+
+Nothing changes on its own: you choose the version to keep.
+
+## Stop the test
+
+Click **Stop the test**, then choose the version new leads will get:
+
+- **Version A**: the sequence's first message stays as it is.
+- **Version B**: it replaces the sequence's first message.
+
+Leads still waiting for their first message keep getting the version they were assigned. You can then **Start a new test**.
+
+<Warning>
+While a test runs, you can't change the sequence's account: stop the test first.
+</Warning>
