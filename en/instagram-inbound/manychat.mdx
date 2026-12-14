@@ -1,0 +1,59 @@
+---
+title: "ManyChat, then Orsay"
+description: "ManyChat sends the welcome message, then the Orsay agent takes over the conversation as soon as the person replies."
+---
+
+ManyChat greets your new Instagram followers, the Orsay agent carries the conversation on. Both tools run on the same account: you only need to set up each one.
+
+## What happens
+
+1. ManyChat sends its welcome message, then stops.
+2. The person replies.
+3. Orsay creates the lead and the agent replies. It sees ManyChat's welcome message in the conversation history.
+
+Until the person replies, Orsay does nothing.
+
+## In ManyChat
+
+<Steps>
+  <Step title="End the welcome flow after the first message">
+    The flow sends the welcome and contains no question and no follow-up. Anything ManyChat sends afterwards lands in the same conversation as the Orsay agent.
+  </Step>
+  <Step title="Turn off the default reply">
+    Switch off ManyChat's **Default Reply**. Otherwise ManyChat and Orsay both answer the person's first message.
+  </Step>
+  <Step title="Check your other DM automations">
+    A ManyChat automation that answers direct messages (DM keywords, for example) answers at the same time as the Orsay agent. Keep only the ones you want to answer instead of Orsay.
+  </Step>
+</Steps>
+
+## In Orsay
+
+<Steps>
+  <Step title="Create an Instagram “Message received” sequence">
+    Follow [3. Create your sequence](/en/instagram-inbound/3-sequence) with the **Message received** trigger.
+  </Step>
+  <Step title="Also respond to ongoing conversations">
+    In the agent tab, turn on **Also respond to ongoing conversations**. The conversation already holds ManyChat's welcome message: without this setting, the agent stays off for that person.
+  </Step>
+  <Step title="Let the AI turn on even if you wrote first">
+    Leave **Don't turn on the AI if I sent the first message** off. Your account sent the welcome: with this setting on, the agent would never answer the people ManyChat greeted.
+  </Step>
+  <Step title="Publish">
+    Toggle on and publish the sequence.
+  </Step>
+</Steps>
+
+## Limits
+
+<Warning>
+**Orsay doesn't write first.** Instagram doesn't tell Orsay about new followers: ManyChat sends the welcome, and the agent waits for the person to reply.
+</Warning>
+
+- **Orsay answers every DM**, not only the people ManyChat greeted. Someone who writes in another ManyChat flow also gets a reply from the agent.
+- **A message ManyChat sends after the conversation has started counts as a manual reply.** By default the agent then switches off for that conversation. You can keep it on in **[Settings → Workspace → Conversations](https://app.orsay.ai/settings/workspace/conversations)**, but both tools will then answer the person.
+- **ManyChat and Orsay both receive every message.** Nothing stops them from both replying: the ManyChat setup above is what prevents it.
+
+## See also
+
+→ [4. Manage conversations](/en/instagram-inbound/4-conversations)
