@@ -36,8 +36,13 @@ Until the person replies, Orsay does nothing.
   <Step title="Also respond to ongoing conversations">
     In the agent tab, turn on **Also respond to ongoing conversations**. The conversation already holds ManyChat's welcome message: without this setting, the agent stays off for that person.
   </Step>
-  <Step title="Let the AI turn on even if you wrote first">
-    Leave **Don't turn on the AI if I sent the first message** off. Your account sent the welcome: with this setting on, the agent would never answer the people ManyChat greeted.
+  <Step title="Paste a phrase from the welcome message">
+    In **Only take over after this phrase**, paste one unbroken part of the ManyChat welcome message, without the first name: for "Hi Julie, thanks for following", paste "thanks for following".
+
+    The agent then only takes over conversations where your account sent a message containing this phrase. Other ongoing conversations get no reply, and people who write to you first still get the agent.
+  </Step>
+  <Step title="Without a phrase, let the AI turn on even if you wrote first">
+    If you leave the phrase empty, also leave **Don't turn on the AI if I sent the first message** off. Your account sent the welcome: with this setting on, the agent would never answer the people ManyChat greeted. While a phrase is set, this setting has no effect: the phrase decides.
   </Step>
   <Step title="Publish">
     Toggle on and publish the sequence.
@@ -50,7 +55,7 @@ Until the person replies, Orsay does nothing.
 **Orsay doesn't write first.** Instagram doesn't tell Orsay about new followers: ManyChat sends the welcome, and the agent waits for the person to reply.
 </Warning>
 
-- **Orsay answers every DM**, not only the people ManyChat greeted. Someone who writes in another ManyChat flow also gets a reply from the agent.
+- **Without a phrase, Orsay answers every DM**, not only the people ManyChat greeted. Someone who writes in another ManyChat flow also gets a reply from the agent. With a phrase, ongoing conversations where your account did not send that phrase get no reply.
 - **A message ManyChat sends after the conversation has started counts as a manual reply.** By default the agent then switches off for that conversation. You can keep it on in **[Settings → Workspace → Conversations](https://app.orsay.ai/settings/workspace/conversations)**, but both tools will then answer the person.
 - **ManyChat and Orsay both receive every message.** Nothing stops them from both replying: the ManyChat setup above is what prevents it.
 

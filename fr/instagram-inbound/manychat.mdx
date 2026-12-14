@@ -36,8 +36,13 @@ Tant que la personne ne répond pas, Orsay ne fait rien.
   <Step title="Répondez aussi aux conversations en cours">
     Dans l'onglet de l'agent, activez **Répondre aussi aux conversations en cours**. La conversation contient déjà le message de bienvenue de ManyChat : sans ce réglage, l'agent reste coupé pour cette personne.
   </Step>
-  <Step title="Laissez l'IA s'activer même si vous avez écrit en premier">
-    Laissez désactivé **Ne pas activer l'IA si j'ai envoyé le premier message**. C'est votre compte qui a envoyé la bienvenue : avec ce réglage activé, l'agent ne répondrait jamais aux personnes accueillies par ManyChat.
+  <Step title="Collez une phrase du message de bienvenue">
+    Dans **Reprendre seulement après cette phrase**, collez un morceau d'un seul tenant du message de bienvenue ManyChat, sans le prénom : pour « Salut Julie, merci de t'être abonné », collez « merci de t'être abonné ».
+
+    L'agent ne reprend alors que les conversations où votre compte a envoyé un message contenant cette phrase. Les autres conversations en cours restent sans réponse, et les personnes qui vous écrivent en premier ont toujours l'agent.
+  </Step>
+  <Step title="Sans phrase, laissez l'IA s'activer même si vous avez écrit en premier">
+    Si vous laissez la phrase vide, laissez aussi désactivé **Ne pas activer l'IA si j'ai envoyé le premier message**. C'est votre compte qui a envoyé la bienvenue : avec ce réglage activé, l'agent ne répondrait jamais aux personnes accueillies par ManyChat. Quand une phrase est renseignée, ce réglage est sans effet : c'est la phrase qui décide.
   </Step>
   <Step title="Publiez">
     Activez et publiez la séquence.
@@ -50,7 +55,7 @@ Tant que la personne ne répond pas, Orsay ne fait rien.
 **Orsay n'écrit pas en premier.** Instagram ne prévient pas Orsay d'un nouvel abonné : c'est ManyChat qui envoie la bienvenue, et l'agent attend la réponse de la personne.
 </Warning>
 
-- **Orsay répond à tous les DM**, pas seulement aux personnes accueillies par ManyChat. Une personne qui écrit dans un autre flux ManyChat reçoit aussi une réponse de l'agent.
+- **Sans phrase, Orsay répond à tous les DM**, pas seulement aux personnes accueillies par ManyChat. Une personne qui écrit dans un autre flux ManyChat reçoit aussi une réponse de l'agent. Avec une phrase, les conversations en cours où votre compte n'a pas envoyé cette phrase restent sans réponse.
 - **Un message envoyé par ManyChat après le début de la conversation compte comme une réponse manuelle.** Par défaut, l'agent se coupe alors sur cette conversation. Vous pouvez le garder actif dans **[Paramètres → Espace de travail → Conversations](https://app.orsay.ai/settings/workspace/conversations)**, mais les deux outils répondront alors à la personne.
 - **ManyChat et Orsay reçoivent chaque message.** Rien ne les empêche de répondre tous les deux : c'est la configuration ManyChat ci-dessus qui l'évite.
 

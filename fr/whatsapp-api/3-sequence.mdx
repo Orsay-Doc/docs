@@ -41,9 +41,32 @@ Une **séquence** sur l'API WhatsApp Business commence toujours par un **message
   </Step>
 </Steps>
 
-## La règle des 24 heures
+## La règle des 24 heures {#24h-window}
 
-WhatsApp Business a une **fenêtre de 24h** pour répondre : après que le lead a répondu, l'agent peut écrire librement pendant 24h. Ensuite, vous devez envoyer un nouveau template approuvé pour rouvrir la conversation. Utilisez les **relances** dans la séquence pour planifier des ré-engagements basés sur templates au bon rythme.
+WhatsApp Business refuse les messages libres envoyés plus de **24 h après le dernier message du lead**. Passé ce délai, seul un template approuvé peut rouvrir la conversation.
+
+Les relances de l'agent en tiennent compte :
+
+- Une relance prévue après la fermeture de la fenêtre est **avancée** juste avant (30 min avant, ou à la dernière heure de travail), s'il reste au moins 1 h depuis le message précédent.
+- Sinon, elle est **annulée**, ainsi que les relances suivantes.
+
+Chaque relance avancée ou annulée apparaît dans la conversation, avec sa raison.
+
+### Relancer par template après 24 h {#template-followup}
+
+Dans l'onglet de l'agent, sous les relances, activez **Relancer par template après 24 h**. Quand la fenêtre annule une relance, Orsay envoie à la place le template `orsay_relance`, en français :
+
+> Bonjour, je reviens vers vous suite à notre échange. Vous avez toujours un moment pour en parler ?
+
+- Seulement pour les leads arrivés après l'activation.
+- Au plus un template par réponse de l'IA, et jamais deux fois en 7 jours au même lead.
+- Il ne part pas si le lead répond avant, ni tant que Meta n'a pas approuvé le template.
+
+Dans la conversation, la relance concernée affiche **Relance remplacée par le template orsay_relance**, avec le message de l'IA qu'il remplace.
+
+<Warning>
+**Payant.** Meta facture chaque template envoyé sur votre compte WhatsApp Business.
+</Warning>
 
 ## Leads en masse via CSV ou Zapier
 
