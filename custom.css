@@ -47,17 +47,6 @@ toc-item[data-active] {
   background-color: var(--orsay-link);
 }
 
-#footer a[href="https://wa.me/33780905889"],
-#footer a[href="https://wa.me/33780905889/"] {
-  color: var(--orsay-link);
-}
-
-#footer a[href="https://wa.me/33780905889"] img,
-#footer a[href="https://wa.me/33780905889/"] img {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-
 a:focus-visible,
 button:focus-visible,
 [tabindex]:focus-visible {
@@ -198,10 +187,5 @@ button:focus-visible,
   button:focus-visible,
   [tabindex]:focus-visible {
     outline: 3px solid Highlight;
-  }
-
-  #footer a[href="https://wa.me/33780905889"] img,
-  #footer a[href="https://wa.me/33780905889/"] img {
-    forced-color-adjust: auto;
   }
 }
