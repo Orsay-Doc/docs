@@ -7,7 +7,6 @@ Source of [docs.orsay.ai](https://docs.orsay.ai), built with [Mintlify](https://
 ```
 docs.json               navigation, redirects, theme
 custom.css              brand overrides (loaded on every page)
-footer-whatsapp.js      WhatsApp icon in the footer (loaded on every page)
 fr/ and en/             one folder per language, same tree in both
   home.mdx
   changelog.mdx

@@ -260,7 +260,7 @@
       },
       {
         "label": "Support",
-        "href": "https://wa.me/33780905889"
+        "href": "mailto:support@orsay.ai"
       }
     ],
     "primary": {
@@ -271,8 +271,7 @@
   },
   "footer": {
     "socials": {
-      "website": "https://orsay.ai/",
-      "telegram": "https://wa.me/33780905889"
+      "website": "https://orsay.ai/"
     }
   }
 }
